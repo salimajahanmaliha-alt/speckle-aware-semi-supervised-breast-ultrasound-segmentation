@@ -13,10 +13,6 @@
   <b>Mean Teacher</b> semi-supervised pipeline for breast ultrasound lesion segmentation on the <b>BUSI</b> dataset.
 </p>
 
-> **Mini project**  
-> Department of Computer Science & Engineering  
-> East West University, Dhaka, Bangladesh
-
 ---
 
 ## Overview
@@ -70,22 +66,6 @@ calibration and uncertainty analyses.
 | Tauber (LCV) | Speckle statistics | `lcv_map`, `speckle_reliability` |
 | PCCS, Curated BUSI, BUS-Set | Malignant bias, leakage, lesion-size bias | benign/malignant Dice, `leakage_study`, size-wise Dice |
 
-Full bibliographic details are in the accompanying paper / `references.bib`.
-
----
-
-## Repository structure
-
-```text
-.
-├── speckle_aware_segmentation.ipynb   # the full pipeline (single notebook)
-├── requirements.txt                   # Python dependencies
-├── README.md
-├── LICENSE
-├── CITATION.cff
-└── .gitignore
-```
-
 ---
 
 ## Installation
@@ -102,13 +82,6 @@ pip install -r requirements.txt
 
 BUSI (Breast Ultrasound Images Dataset) from Kaggle:  
 https://www.kaggle.com/datasets/aryashah2k/breast-ultrasound-images-dataset
-
-Original paper: Al-Dhabyani et al., *Dataset of breast ultrasound images*, Data in Brief, 2020.
-
-The notebook searches `/kaggle/input`, `/content` and `~/.cache/kagglehub` for a folder that contains
-`benign/` and `malignant/`.
-
-> Images are **not** included in this repository.
 
 ## How to run
 
