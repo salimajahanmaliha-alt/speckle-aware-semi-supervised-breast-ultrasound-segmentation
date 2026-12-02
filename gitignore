@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data and outputs (do not commit datasets or large results)
+Dataset_BUSI*/
+busi/
+*.zip
+*.h5
+*.keras
+*.weights.h5
+results/
+OUT_DIR/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Speckle-Aware Semi-Supervised Breast Ultrasound Lesion Segmentation"
+type: software
+year: 2026
+authors:
+  - given-names: "Salima"
+    family-names: "Jahan"
+    email: "2023-2-60-075@std.ewubd.edu"
+repository-code: "https://github.com/salimajahanmaliha-alt/speckle-aware-semi-supervised-breast-ultrasound-segmentation"
+license: MIT
